@@ -135,6 +135,12 @@ docker-compose up -d
 
 ## 📚 Documentation
 
+- [🚀 Quick Start Guide](./QUICKSTART.md) - Get started in 5 minutes
+- [📖 API Documentation](./API.md) - Complete API reference
+- [🏗️ Architecture](./ARCHITECTURE.md) - System design and architecture
+- [🔐 Security Policy](./SECURITY.md) - Security guidelines
+- [🤝 Contributing](./CONTRIBUTING.md) - How to contribute
+- [📝 Changelog](./CHANGELOG.md) - Version history
 - [Backend Documentation](./backend/README.md)
 - [AI Service Documentation](./ai/README.md)
 - [Frontend Documentation](./landingpage/README.md)
