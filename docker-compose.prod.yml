@@ -1,6 +1,6 @@
 services:
   backend:
-    image: shemanto27/wondertales:backend-latest
+    image: Mehedi259/wondertales:backend-latest
     container_name: wondertales-backend
     ports:
       - "8000:8000"
@@ -12,7 +12,7 @@ services:
       - wondertales-net
 
   ai:
-    image: shemanto27/wondertales:ai-latest
+    image: Mehedi259/wondertales:ai-latest
     container_name: wondertales-ai
     ports:
       - "8050:8000"
@@ -25,7 +25,7 @@ services:
       - wondertales-net
 
   landingpage:
-    image: shemanto27/wondertales:landingpage-latest
+    image: Mehedi259/wondertales:landingpage-latest
     container_name: wondertales-landingpage
     ports:
       - "8080:80"

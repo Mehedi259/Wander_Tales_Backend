@@ -8,7 +8,7 @@
     landingpage_www_domain: www.wondertaleshub.com
     backend_domain: api.wondertaleshub.com
     ai_domain: ai.wondertaleshub.com
-    certbot_email: shemanto27@gmail.com
+    certbot_email: mehedi259@gmail.com
     backend_env_src: ../../backend/.env
     ai_env_src: ../../ai/.env
     docker_compose_src: ../../docker-compose.prod.yml

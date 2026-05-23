@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 env:
-  DOCKER_REPO: shemanto27/wondertales
+  DOCKER_REPO: Mehedi259/wondertales
   BACKEND_TAG_LATEST: backend-latest
   AI_TAG_LATEST: ai-latest
   LANDINGPAGE_TAG_LATEST: landingpage-latest
